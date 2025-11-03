@@ -30,7 +30,7 @@ Example
 ```  
 
 ### Dataset Creation
-The data was created through a combination of synthetic generation and manual curation, between October 2024 and May 2025. The research work is being published by Oracle, and this data is part of research being released to the community
+The data was created through a combination of synthetic generation and manual curation, between October 2024 and May 2025. The research work is being published by Oracle, and this data is part of research being released to the community.
 
 ### Intended Use
 NLR is being shared with the research community to facilitate reproduction of our results and foster further research in this area.
