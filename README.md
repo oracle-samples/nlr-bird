@@ -20,7 +20,8 @@ NLR: The natural language representation of the db_result.
 result_size_complexity: row count + column count of the db_result.
 
 Example
-```{
+```
+{
   "question_id": 0,
   "db_id": "financial",
   "NLR": "There are 13 accounts who choose issuance after transaction staying in the East Bohemia region.",
