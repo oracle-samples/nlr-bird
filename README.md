@@ -1,28 +1,42 @@
-*This repository acts as a template for all of Oracle’s GitHub repositories. It contains information about the guidelines for those repositories. All files and sections contained in this template are mandatory, and a GitHub app ensures alignment with these guidelines. To get started with a new repository, replace the italic paragraphs with the respective text for your project.*
+# NLR
 
-# Project name
+This repository contains NLR dataset samples.
 
-*Describe your project's features, functionality and target audience*
+NLR dataset contains samples of natural language representations (NLRs) across questions from multiple domains, presenting a new data point for Natural Language Representation, thereby enabling users to test components of DB interaction systems end-to-end.
 
-## Installation
+## Getting Started
 
-*Provide detailed step-by-step installation instructions. You can name this section **How to Run** or **Getting Started** instead of **Installation** if that's more acceptable for your project*
+The data can be found at `dataset/NLR_labels.json`.
+
 
 ## Documentation
+### Dataset Details
 
-*Developer-oriented documentation can be published on GitHub, but all product documentation must be published on <https://docs.oracle.com>*
+Each sample in `dataset/NLR_labels.json` contains the following fields:
 
-## Examples
+question_id: ID for the sample question.
+db_id: domain of the database
+NLR: The natural language representation of the db_result.
+result_size_complexity: row count + column count of the db_result.
 
-*Describe any included examples or provide a link to a demo/tutorial*
+Example
+```{
+  "question_id": 0,
+  "db_id": "financial",
+  "NLR": "There are 13 accounts who choose issuance after transaction staying in the East Bohemia region.",
+  "result_size_complexity": 2
+}
+```  
 
-## Help
+### Dataset Creation
+The data was created through a combination of synthetic generation and manual curation, between October 2024 and May 2025. The research work is being published by Oracle, and this data is part of research being released to the community
 
-*Inform users on where to get help or how to receive official support from Oracle (if applicable)*
+### Intended Use
+NLR is being shared with the research community to facilitate reproduction of our results and foster further research in this area.
+
+NLR is intended to be used by domain experts who are independently capable of evaluating the quality of outputs before acting on them.
 
 ## Contributing
-
-*If your project has specific contribution requirements, update the CONTRIBUTING.md file to ensure those requirements are clearly explained*
 
 This project welcomes contributions from the community. Before submitting a pull request, please [review our contribution guide](./CONTRIBUTING.md)
 
@@ -32,13 +46,7 @@ Please consult the [security guide](./SECURITY.md) for our responsible security 
 
 ## License
 
-*The correct copyright notice format for both documentation and software is*
-    "Copyright (c) [year,] year Oracle and/or its affiliates."
-*You must include the year the content was first released (on any platform) and the most recent year in which it was revised*
-
-Copyright (c) 2023 Oracle and/or its affiliates.
-
-*Replace this statement if your project is not licensed under the UPL*
+Copyright (c) 2025 Oracle and/or its affiliates.
 
 Released under the Universal Permissive License v1.0 as shown at
 <https://oss.oracle.com/licenses/upl/>.
