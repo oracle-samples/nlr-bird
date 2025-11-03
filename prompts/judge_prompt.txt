@@ -1,0 +1,11 @@
+Question: {q}
+
+Actual answer: {ip}
+
+Model generated answer: {op}
+
+For the above question, you have the correct answer (`Actual answer`) known and a model generated answer. Compare if the model generated answer contains complete and correct information to answer the question as the actual answer.
+It is ok if the format is different but core information in the model generated answer should match the correct answer as it relates to the question.
+Does the model generated answer hold the same information as the actual answer? Say True or False.
+
+Evaluation:
